@@ -1,0 +1,20 @@
+
+> my-v0-project@0.1.0 dev
+> next dev
+
+  ▲ Next.js 14.2.16
+  - Local:        http://localhost:3001
+
+ ✓ Starting...
+ ✓ Ready in 5.4s
+ ○ Compiling / ...
+ ✓ Compiled / in 8.6s (749 modules)
+ GET / 200 in 9428ms
+ ○ Compiling /aneurysm-detection ...
+ ✓ Compiled /aneurysm-detection in 1232ms (735 modules)
+ ○ Compiling /api-integration ...
+ ✓ Compiled /api-integration in 876ms (726 modules)
+ ○ Compiling /about ...
+ ✓ Compiled /about in 686ms (729 modules)
+ ○ Compiling /contact ...
+ ✓ Compiled /contact in 746ms (735 modules)
